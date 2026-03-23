@@ -1,0 +1,11 @@
+.journal__add {
+	padding: 10px;
+	/* text-align: center; */
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 8px;
+	font-size: 16px;
+	font-weight: 600;
+	font-style: normal;
+}

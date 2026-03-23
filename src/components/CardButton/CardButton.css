@@ -1,0 +1,15 @@
+.card__button {
+    background: rgba(255, 255, 255, 0.03);
+    align-self: flex-start;
+    width: 100%;
+    padding: 20px;
+		color: #fff;
+		border: 0;
+		cursor: pointer;
+		transition: all 0.25s;
+		text-align: start;
+		display: block;
+}
+.card__button:hover {
+	background: rgba(255, 255, 255, 0.10);
+}

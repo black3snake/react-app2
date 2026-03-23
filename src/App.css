@@ -1,0 +1,6 @@
+.app {
+	padding: 30px;
+	display: grid;
+	grid-template-columns: 400px 3fr;
+	grid-template-rows: 1fr;
+}

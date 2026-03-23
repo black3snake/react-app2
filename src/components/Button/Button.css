@@ -1,0 +1,18 @@
+.button {
+    padding: 8px 20px;
+    font-size: 16px;
+    font-weight: 500;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    transition: all 0.25ms;
+    cursor: pointer;
+    align-self: flex-start;
+}
+.accent:hover {
+    background: #3331a8;
+    color: azure;
+}
+
+.accent {
+    background: #6967e6;
+}
